@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Text Editor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="toolbar">
+        <button onclick="formatText('bold')">Bold</button>
+        <button onclick="formatText('italic')">Italic</button>
+        <button onclick="formatText('underline')">Underline</button>
+
+        <label class="text_color">Text Color:
+            <input type="color" onchange="changeTextColor(this.value)">
+        </label>
+
+        <label class="text_size">Font Size:
+            <select onchange="changeFontSize(this.value)">
+                <option value="3">Normal</option>
+                <option value="1">Small</option>
+                <option value="5">Large</option>
+                <option value="7">Extra Large</option>
+            </select>
+        </label>
+
+        <button onclick="toggleTheme()">🌙 / ☀️</button>
+    </div>
+
+    <div id="editor" contenteditable="true">
+        Type your text here...
+    </div>
+
+    <div class="actions">
+        <button onclick="saveText()">Save as .txt</button>
+        <button class="clear" onclick="clearEditor()">Clear</button>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

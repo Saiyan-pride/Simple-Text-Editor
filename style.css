@@ -1,0 +1,89 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f0f0f0;
+    transition: background 0.3s, color 0.3s;
+}
+
+.toolbar {
+    background: #333;
+    padding: 10px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.toolbar button,
+.toolbar select,
+.toolbar input[type="color"] {
+    padding: 5px 10px;
+    cursor: pointer;
+    border: none;
+    border-radius: 4px;
+}
+
+.toolbar button {
+    background: #555;
+    color: white;
+}
+
+.toolbar button:hover {
+    background: #777;
+}
+
+#editor {
+    width: 80%;
+    max-width: 900px;
+    height: 70vh;
+    margin: 20px auto;
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+    outline: none;
+    overflow-y: auto;
+}
+
+.actions {
+    padding: 10px;
+    background: #fff;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+.actions button {
+    padding: 5px 15px;
+    cursor: pointer;
+    border: none;
+    border-radius: 4px;
+    background: #28a745;
+    color: white;
+}
+
+.actions button.clear {
+    background: #dc3545;
+}
+
+body.dark-mode {
+    background: #181818;
+    color: white;
+}
+
+body.dark-mode .toolbar {
+    background: #222;
+}
+
+body.dark-mode #editor {
+    background: #2c2c2c;
+    color: white;
+}
+
+body.dark-mode .actions {
+    background: #222;
+}
+
+.text_color, .text_size {
+    color: #f0f0f0;
+}
